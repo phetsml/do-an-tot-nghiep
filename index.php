@@ -1,2 +1,2 @@
 <?php
-echo "Xin chao! Du an PHP da chay thanh cong.";
+echo "Xin chao! Toi da sua thu file index.php.";
